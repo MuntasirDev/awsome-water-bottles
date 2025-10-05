@@ -1,0 +1,18 @@
+.bottles-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  justify-items: center;
+  align-items: start;
+  padding: 20px;
+}
+
+.bottles-header {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 10px 20px;
+  margin-bottom: 15px;
+  background: #f5f5f5;   
+  border-radius: 10px;   
+}

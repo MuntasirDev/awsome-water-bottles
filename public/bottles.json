@@ -1,0 +1,195 @@
+[
+  {
+    "id": 2322,
+    "name": "Nike Water Bottle",
+    "price": 700,
+    "colour": "Ash",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "insulation": "Double Wall, keeps drinks cold up to 24h",
+    "weight": "320g",
+    "brand": "Nike",
+    "img": "https://assets.myntassets.com/h_200,w_200,c_fill,g_auto/h_1440,q_100,w_1080/v1/assets/images/2445548/2018/2/10/11518250180086-PUMA-TR-Bottle-Performance-6771518250180051-1.jpg",
+    "imgSize": {
+      "width": "500px",
+      "height": "500px"
+    }
+  },
+  {
+    "id": 2323,
+    "name": "Kazzomes Water Bottle",
+    "price": 700,
+    "colour": "Navy Blue",
+    "capacity": "650ml",
+    "material": "BPA-Free Plastic",
+    "insulation": "Single Wall, lightweight",
+    "weight": "200g",
+    "brand": "Kazzomes",
+    "img": "https://www.sportsdirect.com/images/imgzoom/84/84016006_xxl.jpg",
+    "imgSize": {
+      "width": "500px",
+      "height": "500px"
+    }
+  },
+  {
+    "id": 2324,
+    "name": "PanzerX Water Bottle",
+    "price": 700,
+    "colour": "Green",
+    "capacity": "1000ml",
+    "material": "Aluminum",
+    "insulation": "Double Wall Vacuum",
+    "weight": "400g",
+    "brand": "PanzerX",
+    "img": "https://tse2.mm.bing.net/th/id/OIP.P-tJ8pq_e9cvEHRY1KDAoQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "imgSize": {
+      "width": "500px",
+      "height": "500px"
+    }
+  },
+  {
+    "id": 2325,
+    "name": "Runz Water Bottle",
+    "price": 700,
+    "colour": "Red",
+    "capacity": "800ml",
+    "material": "Stainless Steel",
+    "insulation": "Hot & Cold, up to 12h",
+    "weight": "350g",
+    "brand": "Runz",
+    "img": "https://s7g10.scene7.com/is/image/UrbanOutfittersEU/5533583424453_072_b?$xlarge$&fit=constrain&qlt=80&wid=683",
+    "imgSize": {
+      "width": "500px",
+      "height": "500px"
+    }
+  },
+  {
+    "id": 2326,
+    "name": "Adidas Jk2 Water Bottle",
+    "price": 700,
+    "colour": "Deep Orange",
+    "capacity": "600ml",
+    "material": "Tritan Plastic",
+    "insulation": "Single Wall, sports use",
+    "weight": "250g",
+    "brand": "Adidas",
+    "img": "https://th.bing.com/th/id/OIP.Qq4IcAwEEQFasQUF4G7IsgHaJ4?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "imgSize": {
+      "width": "500px",
+      "height": "500px"
+    }
+  },
+  {
+    "id": 2327,
+    "name": "HydroPeak Summit Bottle",
+    "price": 950,
+    "colour": "Sky Blue",
+    "capacity": "1200ml",
+    "material": "Stainless Steel",
+    "insulation": "Vacuum Insulated, 36h cold / 18h hot",
+    "weight": "450g",
+    "brand": "HydroPeak",
+    "img": "https://tse3.mm.bing.net/th/id/OIP.9dLZJ9jbBDAqm_liJ0oCHAAAAA?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "imgSize": {
+      "width": "500px",
+      "height": "500px"
+    }
+  },
+  {
+    "id": 2328,
+    "name": "CamelBak Chute Mag",
+    "price": 1100,
+    "colour": "Black",
+    "capacity": "1000ml",
+    "material": "BPA-Free Tritan Plastic",
+    "insulation": "Leak-proof magnetic cap",
+    "weight": "300g",
+    "brand": "CamelBak",
+    "img": "https://img.freepik.com/premium-psd/blue-bottle-with-word-bottle-it-mockup-psd_878857-30.jpg?w=740",
+    "imgSize": {
+      "width": "500px",
+      "height": "500px"
+    }
+  },
+  {
+    "id": 2329,
+    "name": "Contigo AutoSeal Bottle",
+    "price": 1200,
+    "colour": "Purple",
+    "capacity": "710ml",
+    "material": "Stainless Steel",
+    "insulation": "AutoSeal Tech, 24h cold / 12h hot",
+    "weight": "370g",
+    "brand": "Contigo",
+    "img": "https://tse2.mm.bing.net/th/id/OIP.l8kGgH6gzg5uWcIXaqEePwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "imgSize": {
+      "width": "500px",
+      "height": "500px"
+    }
+  },
+  {
+    "id": 2330,
+    "name": "Yeti Rambler Bottle",
+    "price": 1500,
+    "colour": "Silver",
+    "capacity": "1000ml",
+    "material": "Stainless Steel",
+    "insulation": "Triple Wall, keeps drinks cold up to 48h",
+    "weight": "480g",
+    "brand": "Yeti",
+    "img": "https://th.bing.com/th?id=OIF.zzpjg1rvM2%2fEEIWj7nJfeA&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "imgSize": {
+      "width": "500px",
+      "height": "500px"
+    }
+  },
+  {
+    "id": 2331,
+    "name": "Nalgene Wide Mouth Bottle",
+    "price": 900,
+    "colour": "Blue",
+    "capacity": "1000ml",
+    "material": "BPA-Free Plastic",
+    "insulation": "Single Wall, lightweight",
+    "weight": "220g",
+    "brand": "Nalgene",
+    "img": "https://th.bing.com/th/id/R.2f4a514fbd1ba21f6da1cf6b7c3b0790?rik=mecY9ONmMjElUw&pid=ImgRaw&r=0",
+    "imgSize": {
+      "width": "500px",
+      "height": "500px"
+    }
+  },
+  {
+    "id": 2332,
+    "name": "Sterzy Water Bottle",
+    "price": 700,
+    "colour": "Ash",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "insulation": "Double Wall, keeps drinks cold up to 24h",
+    "weight": "320g",
+    "brand": "Nike",
+    "img": "https://oceanbottle.co/cdn/shop/collections/500ml_GO_-_Front_-_Obsidian_Black.jpg?v=1709034876",
+    "imgSize": {
+      "width": "500px",
+      "height": "500px"
+    }
+  },
+  {
+    "id": 2333,
+    "name": "Nike Water Bottle",
+    "price": 700,
+    "colour": "Ash",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "insulation": "Double Wall, keeps drinks cold up to 24h",
+    "weight": "320g",
+    "brand": "Nike",
+    "img": "https://tse3.mm.bing.net/th/id/OIP.Fl1xuhlu9ZQgJSUTVWlxRQHaHa?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "imgSize": {
+      "width": "500px",
+      "height": "500px"
+    }
+  }
+  
+]
